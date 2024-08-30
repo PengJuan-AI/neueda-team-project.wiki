@@ -12,5 +12,5 @@ https://github.com/YuezhenQin/financial-portfolio-frontend
 Group FanciA  
 https://github.com/PengJuan-AI/neueda-team-project
 
-Group  
+Group Project 2
 https://github.com/YuHao-Tian/finance_dashboard
